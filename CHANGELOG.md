@@ -23,6 +23,11 @@
 - Bump [github.com/cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) from 0.53.4 to 0.53.8 ([#4124](https://github.com/cosmos/gaia/pull/4124))
 - Bump [github.com/opencontainers/runc](https://github.com/opencontainers/runc) from 1.2.8 to 1.3.6 ([#4071](https://github.com/cosmos/gaia/pull/4071))
 
+### Dependencies
+
+- Bump qs from 6.13.0 to 6.16.3 ([#489](https://github.com/mikeyhodl/gaia/pull/489))
+- Bump express from 4.21.2 to 4.22.3 ([#489](https://github.com/mikeyhodl/gaia/pull/489))
+
 ## v28.0.0
 
 *August 7, 2026*
